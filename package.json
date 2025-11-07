@@ -1,0 +1,14 @@
+{
+  "name": "cypressmasterclass",
+  "version": "1.0.0",
+  "description": "Curso Cypress 2025",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Patricia",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
